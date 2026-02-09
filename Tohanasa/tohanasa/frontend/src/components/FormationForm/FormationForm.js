@@ -5,8 +5,6 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import API_BASE_URL from '../../config';
 
 const API_URL = `${API_BASE_URL}/api/formations/formations/`;
-const NOTIFY_URL = `${API_BASE_URL}/api/formations/notify/`;
-const MY_NOTIFICATIONS_URL = `${API_BASE_URL}/api/formations/my-notifications/`;
 
 function FormationList() {
   const [formations, setFormations] = useState([]);

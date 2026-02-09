@@ -7,7 +7,6 @@ import FormationForm from './components/FormationForm/FormationForm';
 import Dashboard from './components/Dashboard/Dashboard';
 import JobPage from './components/job/JobPage';
 import JobSearch from './components/job/JobSearch';
-import JobList from './components/job/JobList';
 import AuthForm from './components/AuthForm/AuthForm';
 import CourseList from './components/CourseList/CourseList';
 import AddJob from './components/job/AddJob'; // Importez le composant AddJob

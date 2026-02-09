@@ -79,6 +79,7 @@ SIMPLE_JWT = {
 
 CORS_ALLOWED_ORIGINS = [
     "https://miradojonas.pythonanywhere.com",
+    "https://projet-110-frontend.vercel.app",
     "http://localhost:3000",
     "http://127.0.0.1:3000",
 ]
@@ -96,6 +97,7 @@ CORS_ALLOW_HEADERS = [
 
 CSRF_TRUSTED_ORIGINS = [
     "https://miradojonas.pythonanywhere.com",
+    "https://projet-110-frontend.vercel.app",
     "http://localhost:3000",
     "http://127.0.0.1:3000",
 ]

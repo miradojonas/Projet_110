@@ -238,6 +238,7 @@ const SocialNetwork = ({ token, isAuthenticated, onLogout }) => {
         } else if (activeTab === 'messages') {
             loadFriends();
         }
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [activeTab]);
 
     useEffect(() => {
@@ -249,6 +250,7 @@ const SocialNetwork = ({ token, isAuthenticated, onLogout }) => {
             }, 5000);
             return () => clearInterval(interval);
         }
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [selectedFriend]);
 
     return (

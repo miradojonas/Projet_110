@@ -1,71 +1,90 @@
-# Getting Started with Create React App
+# Tohanasa - Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Frontend React de la plateforme **Tohanasa** — une application d'aide à la recherche d'emploi, de formations et de réseautage professionnel.
 
-## Available Scripts
+## Fonctionnalités
 
-In the project directory, you can run:
+- 🔐 **Authentification** — Inscription et connexion (JWT)
+- 📋 **Dashboard** — Tableau de bord des formations
+- 💼 **Offres d'emploi** — Recherche et publication d'offres
+- 🎓 **Formations** — Catalogue de formations en ligne/présentiel
+- 👥 **Réseau social** — Publications, amis, messagerie
+- 📄 **Générateur de CV** — Création de CV en ligne
+- 🤖 **Chatbot IA** — Assistant intelligent
+- 📚 **Cours** — Liste de cours disponibles
 
-### `npm start`
+## Prérequis
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Node.js 18+
+- npm 9+
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Installation
 
-### `npm test`
+```bash
+# Cloner le repo
+git clone <URL_DU_REPO>
+cd tohanasa-frontend
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+# Installer les dépendances
+npm install
 
-### `npm run build`
+# Configurer l'URL du backend
+cp .env.example .env
+# Modifier .env avec l'URL de votre API
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Configuration
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Créer un fichier `.env` à la racine :
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```env
+REACT_APP_API_URL=https://miradojonas.pythonanywhere.com
+```
 
-### `npm run eject`
+> L'URL par défaut (si `.env` est absent) pointe vers `https://miradojonas.pythonanywhere.com`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Lancement
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+# Mode développement
+npm start
+# → http://localhost:3000
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Build de production
+npm run build
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Structure du projet
 
-## Learn More
+```
+src/
+├── config.js              # Configuration API (URL backend)
+├── App.js                 # Routes principales
+├── index.js               # Point d'entrée
+├── components/
+│   ├── AuthForm/          # Connexion / Inscription
+│   ├── Chatbot/           # Chatbot IA
+│   ├── CourseList/         # Liste des cours
+│   ├── Dashboard/         # Tableau de bord formations
+│   ├── FormationForm/     # Formations (CRUD)
+│   ├── Home/              # Page d'accueil
+│   ├── Navbar/            # Barre de navigation
+│   ├── SocialNetwork/     # Réseau social & messagerie
+│   ├── cv/                # Générateur de CV
+│   └── job/               # Offres d'emploi
+├── static/                # CSS et JS statiques
+└── styles/                # Styles globaux
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Backend
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Le backend Django est déployé sur PythonAnywhere :
+`https://miradojonas.pythonanywhere.com`
 
-### Code Splitting
+## Technologies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# Tohanasa
+- React 19
+- React Router 7
+- Axios
+- Bootstrap 5
+- Lucide React / React Icons
