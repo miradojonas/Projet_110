@@ -1,0 +1,63 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                    TOHANASA - PROJET NETTOYÉ                  ║
+║          Plateforme d'emploi et de formation                  ║
+╚═══════════════════════════════════════════════════════════════╝
+
+🎯 DÉMARRAGE RAPIDE
+════════════════════
+
+1. Backend Django:
+   ./run_backend.sh
+
+2. Frontend React (nouveau terminal):
+   ./run_frontend.sh
+
+3. Ouvrir dans le navigateur:
+   http://localhost:3000/
+
+
+📚 DOCUMENTATION
+═════════════════
+
+• QUICK_START.md    → Commandes rapides et dépannage
+• START.md          → Guide d'installation détaillé
+• README.md         → Documentation complète
+• CLEANUP_REPORT.md → Rapport de nettoyage
+
+
+✨ CE QUI A ÉTÉ FAIT
+═══════════════════════
+
+✅ Suppression de 18 fichiers inutiles
+✅ Configuration locale uniquement
+✅ Scripts de démarrage automatiques
+✅ Documentation simplifiée
+✅ Backend testé et fonctionnel
+
+
+🌐 URLS DU PROJET
+═══════════════════
+
+Backend API:  http://127.0.0.1:8000/
+Admin Django: http://127.0.0.1:8000/admin/
+Frontend:     http://localhost:3000/
+
+
+📦 MODULES DISPONIBLES
+═══════════════════════
+
+• Authentification (inscription/connexion)
+• Gestion des emplois et cours
+• Génération de CV en PDF
+• Formations
+• Offres d'emploi
+• Chatbot IA (Gemini)
+• Réseau social
+
+
+⚠️  IMPORTANT
+══════════════
+
+Le projet est maintenant configuré pour fonctionner EN LOCAL uniquement.
+Toutes les configurations de déploiement ont été supprimées.
+

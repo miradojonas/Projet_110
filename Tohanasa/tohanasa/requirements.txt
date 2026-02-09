@@ -1,0 +1,8 @@
+Django==5.2.3
+djangorestframework==3.16.1
+django-cors-headers==4.9.0
+djangorestframework-simplejwt==5.5.1
+PyJWT==2.11.0
+Pillow==12.1.0
+pdfkit==1.0.0
+google-genai==1.61.0
